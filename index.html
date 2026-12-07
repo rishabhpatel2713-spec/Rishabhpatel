@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laxman Singh & Poonam | Royal Engagement Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Royal Curtain Opening Overlay -->
+  <div id="curtain-overlay" class="curtain-overlay">
+    <div class="curtain-panel curtain-left"></div>
+    <div class="curtain-panel curtain-right"></div>
+    <div id="curtain-seal" class="curtain-seal">
+      <div class="seal-inner">
+        <p class="seal-blessing">॥ श्री गणेशाय नमः ॥</p>
+        <span class="seal-monogram">L &amp; P</span>
+        <p class="seal-cta">Tap to Open Royal Invitation</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Royal Navigation -->
+  <nav class="navbar">
+    <a href="#home">Invitation</a>
+    <a href="#details">Ceremony</a>
+    <button id="nav-dir-btn" class="nav-btn">Directions</button>
+  </nav>
+
+  <!-- Hero Section with Royal Arch Frame -->
+  <header id="home" class="hero">
+    <div class="royal-frame">
+      <div class="ornament">❖ ✦ ❖</div>
+      <p class="blessing">॥ श्री गणेशाय नमः ॥</p>
+      <p class="parivar-welcome">Rathod Parivar Welcomes You</p>
+      <p class="subtitle">WITH THE BLESSINGS OF OUR BELOVED PARENTS</p>
+
+      <div class="couple-details">
+        <div class="person-block">
+          <h1 class="names">Laxman Singh</h1>
+          <p class="parent-info">Son of Shri Dinesh Singh</p>
+        </div>
+
+        <div class="ampersand">&amp;</div>
+
+        <div class="person-block">
+          <h1 class="names">Poonam</h1>
+          <p class="parent-info">Daughter of Shri Laxman Singh</p>
+        </div>
+      </div>
+
+      <p class="invite-text">Cordially invite you to grace the auspicious occasion of their Royal Engagement Ceremony</p>
+
+      <div class="date-banner">
+        <span>SUNDAY • DECEMBER 13, 2026 • 9:00 AM</span>
+      </div>
+
+      <!-- Live Countdown -->
+      <div id="countdown" class="countdown">
+        <div class="time-box"><span id="days">00</span><small>Days</small></div>
+        <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>Mins</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>Secs</small></div>
+      </div>
+
+      <div class="ornament bottom">❖ ✦ ❖</div>
+    </div>
+  </header>
+
+  <!-- Ceremony & Venue Details -->
+  <section id="details" class="section bg-royal-alt">
+    <div class="section-header">
+      <span class="ornament-small">✦ ❖ ✦</span>
+      <h2>Royal Ceremonies</h2>
+      <div class="gold-divider"></div>
+    </div>
+
+    <div class="cards-container">
+      <div class="royal-card">
+        <h3>Tilak &amp; Ring Ceremony</h3>
+        <p class="card-time">Sunday, Dec 13, 2026 • 9:00 AM Onwards</p>
+        <p>Followed by Royal Feast &amp; Celebrations</p>
+        <p class="dress-code"><strong>Attire:</strong> Traditional Royal / Ethnic</p>
+      </div>
+
+      <div class="royal-card">
+        <h3>The Royal Venue</h3>
+        <p class="venue-name">Maa Ashapura Marriage Garden</p>
+        <p>G35G+658, Makdone, Madhya Pradesh 456668</p>
+        <button id="open-directions-btn" class="btn-gold">📍 Get Directions</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Direction Window (Modal) -->
+  <div id="direction-modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-modal" class="close-btn">&times;</span>
+      <div class="ornament-small">❖ VENUE DIRECTIONS ❖</div>
+      <h3>Maa Ashapura Marriage Garden</h3>
+      <p class="modal-address">G35G+658, Makdone, Madhya Pradesh 456668</p>
+
+      <div class="landmarks">
+        <p><strong>📍 Venue:</strong> Maa Ashapura Marriage Garden</p>
+        <p><strong>📮 Plus Code:</strong> G35G+658, Makdone, MP 456668</p>
+        <p><strong>🧭 Coordinates:</strong> 23.5080376, 76.0754501</p>
+      </div>
+
+      <button id="launch-gmaps-btn" class="btn-royal full-width">
+        See Directions on Google Maps ↗
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>❖ Rathod Parivar • Laxman Singh &amp; Poonam • December 13, 2026 • Makdone, MP ❖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+          </html>
+  
